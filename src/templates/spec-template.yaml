@@ -1,0 +1,26 @@
+# GLM-Spec Specification Template
+
+# Project: my-api-service
+# Description: A RESTful API service built with Node.js and Express
+## Language: javascript
+## Framework: express
+
+## Features
+
+### User Authentication
+- JWT-based user authentication with login and registration endpoints
+
+**Acceptance Criteria:**
+- Users can register with email and password
+- Users can login and receive a JWT token
+- Protected routes require valid JWT token
+- Passwords are hashed with bcrypt
+
+### Data CRUD
+- Full CRUD operations for user resources
+
+**Acceptance Criteria:**
+- Create, read, update, delete operations work correctly
+- Proper validation on all inputs
+- Pagination support for list endpoints
+- Error responses follow REST conventions

@@ -1,0 +1,59 @@
+{
+  "name": "glm-spec",
+  "version": "1.0.0",
+  "description": "🚀 GLM-5.1 Spec-Driven Development CLI Toolkit — Write specs, generate code, ship faster",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "glm-spec": "./dist/index.js",
+    "glm-spec-init": "./dist/commands/init.js",
+    "glm-spec-generate": "./dist/commands/generate.js",
+    "glm-spec-plan": "./dist/commands/plan.js",
+    "glm-spec-review": "./dist/commands/review.js"
+  },
+  "files": [
+    "dist",
+    "src/templates",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "npx tsx src/index.ts",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "glm-5.1",
+    "spec-driven-development",
+    "code-generation",
+    "cli",
+    "ai-agent",
+    "zhipuai",
+    "typescript"
+  ],
+  "author": "GLM-Spec Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gitstq/glm-spec"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "commander": "^12.0.0",
+    "conf": "^13.0.0",
+    "js-yaml": "^4.1.0",
+    "ora": "^8.1.0"
+  },
+  "devDependencies": {
+    "@types/conf": "^5.0.0",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.7.0"
+  }
+}

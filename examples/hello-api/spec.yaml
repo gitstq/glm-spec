@@ -1,0 +1,25 @@
+# GLM-Spec Example: Hello API
+
+# Project: hello-api
+# Description: A simple hello world API service to demonstrate GLM-Spec capabilities
+## Language: javascript
+## Framework: express
+
+## Features
+
+### Greeting Endpoint
+- A GET endpoint that returns a personalized greeting message
+
+**Acceptance Criteria:**
+- GET /hello returns a greeting message
+- Accepts a `name` query parameter for personalization
+- Returns JSON response with proper HTTP status codes
+- Handles missing name parameter gracefully
+
+### Health Check
+- A health check endpoint for monitoring
+
+**Acceptance Criteria:**
+- GET /health returns service status
+- Returns 200 OK with JSON status object
+- Includes uptime and timestamp information
